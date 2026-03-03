@@ -1,0 +1,14 @@
+C:\Users\351353\source\repos\EmployeeMNGT\EmployeeMNGT\bin\Debug\net9.0\EmployeeMNGT.exe
+C:\Users\351353\source\repos\EmployeeMNGT\EmployeeMNGT\bin\Debug\net9.0\EmployeeMNGT.deps.json
+C:\Users\351353\source\repos\EmployeeMNGT\EmployeeMNGT\bin\Debug\net9.0\EmployeeMNGT.runtimeconfig.json
+C:\Users\351353\source\repos\EmployeeMNGT\EmployeeMNGT\bin\Debug\net9.0\EmployeeMNGT.dll
+C:\Users\351353\source\repos\EmployeeMNGT\EmployeeMNGT\bin\Debug\net9.0\EmployeeMNGT.pdb
+C:\Users\351353\source\repos\EmployeeMNGT\EmployeeMNGT\obj\Debug\net9.0\EmployeeMNGT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\351353\source\repos\EmployeeMNGT\EmployeeMNGT\obj\Debug\net9.0\EmployeeMNGT.AssemblyInfoInputs.cache
+C:\Users\351353\source\repos\EmployeeMNGT\EmployeeMNGT\obj\Debug\net9.0\EmployeeMNGT.AssemblyInfo.cs
+C:\Users\351353\source\repos\EmployeeMNGT\EmployeeMNGT\obj\Debug\net9.0\EmployeeMNGT.csproj.CoreCompileInputs.cache
+C:\Users\351353\source\repos\EmployeeMNGT\EmployeeMNGT\obj\Debug\net9.0\EmployeeMNGT.dll
+C:\Users\351353\source\repos\EmployeeMNGT\EmployeeMNGT\obj\Debug\net9.0\refint\EmployeeMNGT.dll
+C:\Users\351353\source\repos\EmployeeMNGT\EmployeeMNGT\obj\Debug\net9.0\EmployeeMNGT.pdb
+C:\Users\351353\source\repos\EmployeeMNGT\EmployeeMNGT\obj\Debug\net9.0\EmployeeMNGT.genruntimeconfig.cache
+C:\Users\351353\source\repos\EmployeeMNGT\EmployeeMNGT\obj\Debug\net9.0\ref\EmployeeMNGT.dll

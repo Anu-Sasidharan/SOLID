@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C318D1C-7519-47ED-90FF-C6B3BDBD3F4B}|TestEmployee\\TestEmployee.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\testemployee\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C318D1C-7519-47ED-90FF-C6B3BDBD3F4B}|TestEmployee\\TestEmployee.csproj|solutionrelative:testemployee\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C318D1C-7519-47ED-90FF-C6B3BDBD3F4B}|TestEmployee\\TestEmployee.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\testemployee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C318D1C-7519-47ED-90FF-C6B3BDBD3F4B}|TestEmployee\\TestEmployee.csproj|solutionrelative:testemployee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\employeemngt\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|solutionrelative:employeemngt\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\employeemngt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|solutionrelative:employeemngt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\employeemngt\\consoleui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|solutionrelative:employeemngt\\consoleui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\employeemngt\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|solutionrelative:employeemngt\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\employeemngt\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|solutionrelative:employeemngt\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\employeemngt\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|solutionrelative:employeemngt\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\TestEmployee\\Employee.cs",
+              "RelativeDocumentMoniker": "TestEmployee\\Employee.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\TestEmployee\\Employee.cs",
+              "RelativeToolTip": "TestEmployee\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T06:28:16.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\TestEmployee\\Program.cs",
+              "RelativeDocumentMoniker": "TestEmployee\\Program.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\TestEmployee\\Program.cs",
+              "RelativeToolTip": "TestEmployee\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T06:27:47.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConsoleUI.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\ConsoleUI.cs",
+              "RelativeDocumentMoniker": "EmployeeMNGT\\ConsoleUI.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\ConsoleUI.cs",
+              "RelativeToolTip": "EmployeeMNGT\\ConsoleUI.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAJ0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T04:34:02.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "EmployeeMNGT\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\EmployeeService.cs",
+              "RelativeToolTip": "EmployeeMNGT\\EmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T04:29:48.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeMNGT\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\EmployeeRepository.cs",
+              "RelativeToolTip": "EmployeeMNGT\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T04:28:17.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeMNGT\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\IEmployeeRepository.cs",
+              "RelativeToolTip": "EmployeeMNGT\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T04:27:27.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeMNGT\\Employee.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\Employee.cs",
+              "RelativeToolTip": "EmployeeMNGT\\Employee.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T04:26:30.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeMNGT\\Program.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\Program.cs",
+              "RelativeToolTip": "EmployeeMNGT\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T04:19:57.028Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

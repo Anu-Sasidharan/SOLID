@@ -1,0 +1,296 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\employeemngt\\consoleui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|solutionrelative:employeemngt\\consoleui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\employeemngt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|solutionrelative:employeemngt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\empmodified\\isalarycalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|solutionrelative:empmodified\\isalarycalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\empmodified\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|solutionrelative:empmodified\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\empmodified\\emailnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|solutionrelative:empmodified\\emailnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\employeemngt\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|solutionrelative:employeemngt\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\employeemngt\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|solutionrelative:employeemngt\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\employeemngt\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|solutionrelative:employeemngt\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\employeemngt\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6195FAA5-D3D6-4E9F-B9A8-8CB30D992762}|EmployeeMNGT\\EmployeeMNGT.csproj|solutionrelative:employeemngt\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\empmodified\\sqlemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|solutionrelative:empmodified\\sqlemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\empmodified\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|solutionrelative:empmodified\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\empmodified\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|solutionrelative:empmodified\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C318D1C-7519-47ED-90FF-C6B3BDBD3F4B}|TestEmployee\\TestEmployee.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\testemployee\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C318D1C-7519-47ED-90FF-C6B3BDBD3F4B}|TestEmployee\\TestEmployee.csproj|solutionrelative:testemployee\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\empmodified\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|solutionrelative:empmodified\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\empmodified\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|solutionrelative:empmodified\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|c:\\users\\351353\\source\\repos\\employeemngt\\empmodified\\permanentsalarycalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD4B5335-15CC-4C6E-AB3F-31D568FF0DAA}|EMPModified\\EMPModified.csproj|solutionrelative:empmodified\\permanentsalarycalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeMNGT\\Program.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\Program.cs",
+              "RelativeToolTip": "EmployeeMNGT\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T04:44:59.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeMNGT\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\EmployeeRepository.cs",
+              "RelativeToolTip": "EmployeeMNGT\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T03:59:34.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "EmployeeMNGT\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\EmployeeService.cs",
+              "RelativeToolTip": "EmployeeMNGT\\EmployeeService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T03:59:02.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConsoleUI.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\ConsoleUI.cs",
+              "RelativeDocumentMoniker": "EmployeeMNGT\\ConsoleUI.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\ConsoleUI.cs",
+              "RelativeToolTip": "EmployeeMNGT\\ConsoleUI.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAIAwwA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T03:59:00.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmailNotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\EmailNotificationService.cs",
+              "RelativeDocumentMoniker": "EMPModified\\EmailNotificationService.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\EmailNotificationService.cs",
+              "RelativeToolTip": "EMPModified\\EmailNotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:30:00.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "INotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\INotificationService.cs",
+              "RelativeDocumentMoniker": "EMPModified\\INotificationService.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\INotificationService.cs",
+              "RelativeToolTip": "EMPModified\\INotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:27:14.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ISalaryCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\ISalaryCalculator.cs",
+              "RelativeDocumentMoniker": "EMPModified\\ISalaryCalculator.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\ISalaryCalculator.cs",
+              "RelativeToolTip": "EMPModified\\ISalaryCalculator.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAArwAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:27:13.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeMNGT\\Employee.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\Employee.cs",
+              "RelativeToolTip": "EmployeeMNGT\\Employee.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T04:40:54.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeMNGT\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EmployeeMNGT\\IEmployeeRepository.cs",
+              "RelativeToolTip": "EmployeeMNGT\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T03:59:26.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SqlEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\SqlEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EMPModified\\SqlEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\SqlEmployeeRepository.cs",
+              "RelativeToolTip": "EMPModified\\SqlEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:26:52.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EMPModified\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\IEmployeeRepository.cs",
+              "RelativeToolTip": "EMPModified\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:26:57.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\Employee.cs",
+              "RelativeDocumentMoniker": "EMPModified\\Employee.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\Employee.cs",
+              "RelativeToolTip": "EMPModified\\Employee.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:27:19.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\TestEmployee\\Employee.cs",
+              "RelativeDocumentMoniker": "TestEmployee\\Employee.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\TestEmployee\\Employee.cs",
+              "RelativeToolTip": "TestEmployee\\Employee.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T04:23:53.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "EMPModified\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\EmployeeService.cs",
+              "RelativeToolTip": "EMPModified\\EmployeeService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:27:17.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PermanentSalaryCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\PermanentSalaryCalculator.cs",
+              "RelativeDocumentMoniker": "EMPModified\\PermanentSalaryCalculator.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\PermanentSalaryCalculator.cs",
+              "RelativeToolTip": "EMPModified\\PermanentSalaryCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:27:11.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\Program.cs",
+              "RelativeDocumentMoniker": "EMPModified\\Program.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\EmployeeMNGT\\EMPModified\\Program.cs",
+              "RelativeToolTip": "EMPModified\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:27:10.555Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
